@@ -2319,7 +2319,7 @@ window.RECIPE_DATA = {
         "中高火2分钟"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "快手"
       ],
       "tip": "面糊别超过杯子2/3",
@@ -2354,7 +2354,7 @@ window.RECIPE_DATA = {
         "听到爆裂间隔2秒取出"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "零食"
       ],
       "tip": "用微波炉专用爆米花袋",
@@ -2767,7 +2767,7 @@ window.RECIPE_DATA = {
       ],
       "tags": [
         "零食",
-        "抖音邪修"
+        "抖音妙招"
       ],
       "tip": "一定要开口防炸",
       "image": ""
@@ -2953,7 +2953,7 @@ window.RECIPE_DATA = {
         "倒入模具中高火1分半"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "甜品"
       ],
       "tip": "中心微流心关键在火候",
@@ -3002,7 +3002,7 @@ window.RECIPE_DATA = {
       "name": "3秒剥蒜不粘手",
       "emoji": "🧄",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "high",
       "powerName": "高火",
       "minutes": 1,
@@ -3018,7 +3018,7 @@ window.RECIPE_DATA = {
         "轻搓即脱皮"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "时间别超10秒，否则变熟蒜",
@@ -3029,7 +3029,7 @@ window.RECIPE_DATA = {
       "name": "微波炉快速发面",
       "emoji": "🍞",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "low",
       "powerName": "低火",
       "minutes": 2,
@@ -3057,7 +3057,7 @@ window.RECIPE_DATA = {
         "低火2分钟后焖10分钟"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "面食"
       ],
       "tip": "低火是关键，高火会烫死酵母",
@@ -3068,7 +3068,7 @@ window.RECIPE_DATA = {
       "name": "微波化冻肉不柴",
       "emoji": "🍖",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "low",
       "powerName": "低火",
       "minutes": 3,
@@ -3084,7 +3084,7 @@ window.RECIPE_DATA = {
         "翻面再1分钟"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "低火缓慢化冻不影响口感",
@@ -3095,7 +3095,7 @@ window.RECIPE_DATA = {
       "name": "微波速成香草油",
       "emoji": "🌿",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "medium",
       "powerName": "中火",
       "minutes": 2,
@@ -3115,7 +3115,7 @@ window.RECIPE_DATA = {
         "静置放凉过滤"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "调味"
       ],
       "tip": "加盖留缝防溅油",
@@ -3126,7 +3126,7 @@ window.RECIPE_DATA = {
       "name": "一句话蒸蛋不老化",
       "emoji": "🥚",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "medium",
       "powerName": "中火",
       "minutes": 4,
@@ -3150,7 +3150,7 @@ window.RECIPE_DATA = {
         "中火4分钟"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "高蛋白"
       ],
       "tip": "盖盘比保鲜膜更均匀",
@@ -3161,7 +3161,7 @@ window.RECIPE_DATA = {
       "name": "马克杯三分钟蛋糕",
       "emoji": "🍰",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "mediumHigh",
       "powerName": "中高火",
       "minutes": 2,
@@ -3193,7 +3193,7 @@ window.RECIPE_DATA = {
         "中高火2分钟"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "甜品"
       ],
       "tip": "面糊7分满防溢出",
@@ -3204,7 +3204,7 @@ window.RECIPE_DATA = {
       "name": "微波速软硬黄油",
       "emoji": "🧈",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "low",
       "powerName": "低火",
       "minutes": 1,
@@ -3220,7 +3220,7 @@ window.RECIPE_DATA = {
         "静置30秒即软化"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "别直接高火会融化",
@@ -3231,7 +3231,7 @@ window.RECIPE_DATA = {
       "name": "微波炉煎出脆皮蛋",
       "emoji": "🍳",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "high",
       "powerName": "高火",
       "minutes": 2,
@@ -3251,7 +3251,7 @@ window.RECIPE_DATA = {
         "静置30秒"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "快手"
       ],
       "tip": "专用微波煎蛋盘效果最好",
@@ -3262,7 +3262,7 @@ window.RECIPE_DATA = {
       "name": "微波干花香草叶",
       "emoji": "🌾",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "low",
       "powerName": "低火",
       "minutes": 3,
@@ -3282,7 +3282,7 @@ window.RECIPE_DATA = {
         "翻面再1分钟"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "中途翻面防焦",
@@ -3293,7 +3293,7 @@ window.RECIPE_DATA = {
       "name": "速泡木耳香菇",
       "emoji": "🍄",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "mediumHigh",
       "powerName": "中高火",
       "minutes": 3,
@@ -3313,7 +3313,7 @@ window.RECIPE_DATA = {
         "焖1分钟即泡发"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "比冷水泡快10倍",
@@ -3324,7 +3324,7 @@ window.RECIPE_DATA = {
       "name": "微波去芋头手痒",
       "emoji": "🥔",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "high",
       "powerName": "高火",
       "minutes": 1,
@@ -3340,7 +3340,7 @@ window.RECIPE_DATA = {
         "手不再痒"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "加热破坏致痒成分",
@@ -3351,7 +3351,7 @@ window.RECIPE_DATA = {
       "name": "一句话剥番茄皮",
       "emoji": "🍅",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "high",
       "powerName": "高火",
       "minutes": 1,
@@ -3367,7 +3367,7 @@ window.RECIPE_DATA = {
         "轻松撕皮"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "做番茄酱不用烫锅",
@@ -3378,7 +3378,7 @@ window.RECIPE_DATA = {
       "name": "微波加热剩饭不干",
       "emoji": "🍚",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "medium",
       "powerName": "中火",
       "minutes": 2,
@@ -3398,7 +3398,7 @@ window.RECIPE_DATA = {
         "中火2分钟"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "洒水是蓬松关键",
@@ -3409,7 +3409,7 @@ window.RECIPE_DATA = {
       "name": "微波软化红糖块",
       "emoji": "🍬",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "low",
       "powerName": "低火",
       "minutes": 1,
@@ -3425,7 +3425,7 @@ window.RECIPE_DATA = {
         "轻松碾碎"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "受热均匀不结块",
@@ -3436,7 +3436,7 @@ window.RECIPE_DATA = {
       "name": "微波自制虾片",
       "emoji": "🦐",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "high",
       "powerName": "高火",
       "minutes": 2,
@@ -3452,7 +3452,7 @@ window.RECIPE_DATA = {
         "膨胀酥脆即取出"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "零食"
       ],
       "tip": "务必平铺分批",
@@ -3463,7 +3463,7 @@ window.RECIPE_DATA = {
       "name": "微波温牛奶不结皮",
       "emoji": "🥛",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "medium",
       "powerName": "中火",
       "minutes": 1,
@@ -3479,7 +3479,7 @@ window.RECIPE_DATA = {
         "搅拌后饮用"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "饮品"
       ],
       "tip": "中火短时不结奶皮",
@@ -3490,7 +3490,7 @@ window.RECIPE_DATA = {
       "name": "微波快速醒酒橙",
       "emoji": "🍊",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "low",
       "powerName": "低火",
       "minutes": 1,
@@ -3506,7 +3506,7 @@ window.RECIPE_DATA = {
         "挤汁更多"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "厨房技巧"
       ],
       "tip": "常温橙效果更好",
@@ -3517,7 +3517,7 @@ window.RECIPE_DATA = {
       "name": "微波去腥姜葱水",
       "emoji": "🧊",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "high",
       "powerName": "高火",
       "minutes": 2,
@@ -3541,7 +3541,7 @@ window.RECIPE_DATA = {
         "晾凉做料理基底"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "调味"
       ],
       "tip": "去腥增香一步到位",
@@ -3552,7 +3552,7 @@ window.RECIPE_DATA = {
       "name": "微波烤薯片不油炸",
       "emoji": "🥔",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "medium",
       "powerName": "中火",
       "minutes": 6,
@@ -3576,7 +3576,7 @@ window.RECIPE_DATA = {
         "中火6分钟翻面"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "低卡零食"
       ],
       "tip": "切1mm薄片才脆",
@@ -3587,7 +3587,7 @@ window.RECIPE_DATA = {
       "name": "微波醒发毛巾热敷",
       "emoji": "♨️",
       "category": "evil",
-      "categoryName": "邪修食谱",
+      "categoryName": "懒人妙招",
       "power": "mediumHigh",
       "powerName": "中高火",
       "minutes": 1,
@@ -3607,7 +3607,7 @@ window.RECIPE_DATA = {
         "取出热敷肩颈"
       ],
       "tags": [
-        "抖音邪修",
+        "抖音妙招",
         "生活技巧"
       ],
       "tip": "注意温度防烫伤",
@@ -3642,7 +3642,7 @@ window.RECIPE_DATA = {
     },
     {
       "key": "evil",
-      "name": "邪修食谱",
+      "name": "懒人妙招",
       "emoji": "🔥"
     }
   ],
@@ -3652,7 +3652,7 @@ window.RECIPE_DATA = {
     "medium": "中火",
     "low": "低火"
   },
-  "evilTag": "抖音邪修",
+  "evilTag": "抖音妙招",
   "count": 100,
-  "generatedAt": "2026-12-15T00:48:34.822Z"
+  "generatedAt": "2026-12-15T05:34:08.098Z"
 };
