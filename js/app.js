@@ -34,7 +34,7 @@
     return (m < 10 ? '0' + m : m) + ':' + (s < 10 ? '0' + s : s);
   }
   function disclaimer() {
-    return '<div class="disclaimer"><span>⚠️</span><span>食谱仅供日常参考，加热时间与功率因机型而异，请把控火候；使用微波炉请注意用火用电安全，谨防烫伤。邪修技巧请确认容器适用，风险自负。</span></div>';
+    return '<div class="disclaimer"><span>⚠️</span><span>食谱仅供日常参考，加热时间与功率因机型而异，请把控火候；使用微波炉请注意用火用电安全，谨防烫伤。创意技巧请确认容器适用，风险自负。</span></div>';
   }
   function favBtn(id) {
     var on = C.store.isFavorite(id);
@@ -109,7 +109,7 @@
     return '<div class="hero">' +
         '<div class="hero-title">微波一下 · 百味即成</div>' +
         '<div class="hero-sub">' + C.RECIPES.length + ' 道快手食谱，早餐午餐晚餐全搞定</div>' +
-        '<div class="hero-stats"><span>🍽️ ' + C.RECIPES.length + ' 道食谱</span><span>🔥 抖音邪修专区</span></div>' +
+        '<div class="hero-stats"><span>🍽️ ' + C.RECIPES.length + ' 道食谱</span><span>🔥 抖音妙招专区</span></div>' +
       '</div>' +
       '<div class="quick-card">' +
         '<div class="quick-title">🤔 今天吃什么？一键随机点餐</div>' +
@@ -340,7 +340,7 @@
         '<div class="list-item" data-act="clear-fav"><span class="li-icon">🗑️</span><span class="li-text">清空收藏</span><span class="li-value">' + favCount + ' 道</span><span>›</span></div>' +
       '</div>' +
       '<div class="section-title">关于</div><div class="card">' +
-        '<div class="about-line">📖 收录 ' + C.RECIPES.length + ' 道微波炉快手食谱，覆盖早餐、午餐、晚餐与抖音热门邪修做法</div>' +
+        '<div class="about-line">📖 收录 ' + C.RECIPES.length + ' 道微波炉快手食谱，覆盖早餐、午餐、晚餐与抖音热门创意做法</div>' +
         '<div class="about-line">⚡ 加热时间基于 700W 基准，按你的功率与人份自动换算，实际以机型为准</div>' +
         '<div class="about-line">🧊 收藏、冰箱食材、功率设置保存在本机浏览器，不跨设备同步</div>' +
       '</div>' + disclaimer();
