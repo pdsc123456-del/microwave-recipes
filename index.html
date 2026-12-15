@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FF6F3C">
+  <meta name="description" content="100 道微波炉快手食谱，覆盖早餐、午餐、晚餐与抖音热门邪修做法。支持食材匹配、份量换算、功率调节与加热计时。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="微波炉食谱 · 百味即成">
+  <meta property="og:description" content="100 道微波炉快手食谱，食材匹配、份量换算、加热计时，一机搞定三餐。">
+  <title>微波炉食谱 · 百味即成</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- 顶部栏 -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button class="back-btn" id="backBtn" aria-label="返回" hidden>‹</button>
+        <h1 class="topbar-title" id="topbarTitle">微波炉食谱</h1>
+        <span class="badge-test">100 道快手食谱</span>
+      </div>
+    </header>
+
+    <!-- 页面容器（由 app.js 渲染） -->
+    <main id="view" class="view"></main>
+
+    <!-- 底部 tabBar -->
+    <nav class="tabbar" id="tabbar">
+      <a class="tab" href="#/index" data-tab="index"><span class="tab-ico">📖</span><span>食谱</span></a>
+      <a class="tab" href="#/fridge" data-tab="fridge"><span class="tab-ico">🧊</span><span>冰箱</span></a>
+      <a class="tab" href="#/favorite" data-tab="favorite"><span class="tab-ico">🤍</span><span>收藏</span></a>
+      <a class="tab" href="#/mine" data-tab="mine"><span class="tab-ico">👤</span><span>我的</span></a>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
